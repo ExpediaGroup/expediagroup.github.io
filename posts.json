@@ -1,5 +1,12 @@
 [
   {
+    "title": "Diversifying Property Galleries with Visual Embeddings and Maximal Marginal Relevance",
+    "creator": "Sara Iodice",
+    "link": "https://medium.com/expedia-group-tech/diversifying-property-galleries-with-visual-embeddings-and-maximal-marginal-relevance-30496035dac0?source=rss----38998a53046f---4",
+    "date": "Nov 24, 2026",
+    "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*u5WgKIZiCnE0v6-m"
+  },
+  {
     "title": "How I Taught an AI to Read My Logs",
     "creator": "Vincent DANIEL",
     "link": "https://medium.com/expedia-group-tech/how-i-taught-an-ai-to-read-my-logs-9c04f1cfa750?source=rss----38998a53046f---4",
@@ -61,12 +68,5 @@
     "link": "https://medium.com/expedia-group-tech/using-llms-to-analyze-spark-sql-plans-a-practical-approach-to-debugging-long-running-jobs-35eace7eeec4?source=rss----38998a53046f---4",
     "date": "Jun 30, 2026",
     "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*mI08ZnXv1LyQDEzzemLJrA.jpeg"
-  },
-  {
-    "title": "The Most Expensive Milliseconds Are Unmeasured",
-    "creator": "Divya Gupta Arora",
-    "link": "https://medium.com/expedia-group-tech/the-most-expensive-milliseconds-are-unmeasured-d6cfaaca881d?source=rss----38998a53046f---4",
-    "date": "Jun 3, 2026",
-    "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*2C2DF8u6MlbkeuC5"
   }
 ]
