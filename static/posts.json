@@ -1,5 +1,12 @@
 [
   {
+    "title": "How Expedia Group Builds, Ships and Operates AI Agents with Sira",
+    "creator": "Danny Godbout",
+    "link": "https://medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067?source=rss----38998a53046f---4",
+    "date": "Dec 8, 2026",
+    "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*Bu2T1Scc67IRRzNY"
+  },
+  {
     "title": "Diversifying Property Galleries with Visual Embeddings and Maximal Marginal Relevance",
     "creator": "Sara Iodice",
     "link": "https://medium.com/expedia-group-tech/diversifying-property-galleries-with-visual-embeddings-and-maximal-marginal-relevance-30496035dac0?source=rss----38998a53046f---4",
@@ -61,12 +68,5 @@
     "link": "https://medium.com/expedia-group-tech/how-expedia-group-builds-ai-that-lasts-at-scale-434677770fe9?source=rss----38998a53046f---4",
     "date": "Jul 14, 2026",
     "imageUrl": "https://cdn-images-1.medium.com/max/1024/0*TMheBxvHKcnhWDLq"
-  },
-  {
-    "title": "Using LLMs to Analyze Spark SQL Plans: A Practical Approach to Debugging Long-Running Jobs",
-    "creator": "Sagibhuvana",
-    "link": "https://medium.com/expedia-group-tech/using-llms-to-analyze-spark-sql-plans-a-practical-approach-to-debugging-long-running-jobs-35eace7eeec4?source=rss----38998a53046f---4",
-    "date": "Jun 30, 2026",
-    "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*mI08ZnXv1LyQDEzzemLJrA.jpeg"
   }
 ]
