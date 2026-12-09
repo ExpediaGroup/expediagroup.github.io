@@ -191,7 +191,7 @@
   {
     "name": "waggle-dance",
     "description": "Hive federation service. Enables disparate tables to be concurrently accessed across multiple Hive deployments.",
-    "imageUrl": "https://opengraph.githubassets.com/fbb81ac3a56441e517f90599e007071e36d3b307b1852c6f9981afac39a5bd7a/ExpediaGroup/waggle-dance",
+    "imageUrl": "https://opengraph.githubassets.com/9aba3bf011d8231ca44ef4de4a57d6632f26c6e5775169704c6505639a9b74a8/ExpediaGroup/waggle-dance",
     "repoUrl": "https://github.com/ExpediaGroup/waggle-dance",
     "featured": false
   }
