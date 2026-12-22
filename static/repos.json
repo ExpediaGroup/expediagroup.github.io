@@ -72,7 +72,7 @@
   {
     "name": "catalyst-server",
     "description": "[DEPRECATED] Configuration and composition management for Hapi.js applications.",
-    "imageUrl": "https://opengraph.githubassets.com/f8a79a21dcf02fc91f52e1fc238a9bf5c9c180a1e98495aa21c9e000c15067db/ExpediaGroup/catalyst-server",
+    "imageUrl": "https://opengraph.githubassets.com/a0c4f70e75e9eea5c3d431e12f182f9aefd596386bdffebd00e99551e5e938cd/ExpediaGroup/catalyst-server",
     "repoUrl": "https://github.com/ExpediaGroup/catalyst-server",
     "featured": false
   },
