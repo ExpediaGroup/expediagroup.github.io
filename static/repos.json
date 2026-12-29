@@ -170,7 +170,7 @@
   {
     "name": "spinnaker-pipeline-trigger",
     "description": "Pipeline trigger for Spinnaker utilizing SNS",
-    "imageUrl": "https://opengraph.githubassets.com/5c34660eb7488b6257eba041c393f51380147062d6ad4dd292ad9b833764a9b7/ExpediaGroup/spinnaker-pipeline-trigger",
+    "imageUrl": "https://opengraph.githubassets.com/5841324e5929401b02e24133aa9036c615e2e5c92e0bcf3b3a675575869879dc/ExpediaGroup/spinnaker-pipeline-trigger",
     "repoUrl": "https://github.com/ExpediaGroup/spinnaker-pipeline-trigger",
     "featured": false
   },
@@ -184,7 +184,7 @@
   {
     "name": "styx",
     "description": "Programmable, asynchronous, event-based reverse proxy for JVM.",
-    "imageUrl": "https://opengraph.githubassets.com/f3bc891733c8df7e423f0d6ba839572cb1f3e7b98e91c9f8504946334fda58cf/ExpediaGroup/styx",
+    "imageUrl": "https://opengraph.githubassets.com/4ded834f035e470253e1a3b03a629e88ad3cdacf166abf8a84ec39f2392d6a48/ExpediaGroup/styx",
     "repoUrl": "https://github.com/ExpediaGroup/styx",
     "featured": false
   },
